@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | From operations to systems</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.7 Manrope,sans-serif;background:#0f1f2b;color:#eeece4}
+nav{position:sticky;top:0;background:#0f1f2bf2;padding:12px 6vw;display:flex;gap:18px;flex-wrap:wrap;z-index:2}
+a{color:inherit}
+section{padding:80px 6vw;max-width:1000px;margin:auto;border-bottom:1px solid #ffffff22}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:300;line-height:1.15}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);margin:16px 0}
+h2{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:20px}
+h3{font-size:1.4rem;margin:28px 0 8px}
+p{max-width:40em;margin-bottom:12px}
+svg{width:100%;height:auto;margin:20px 0;fill:#eeece4;font-size:15px}
+.route{fill:none;stroke:#8cc7c2;stroke-width:2;stroke-dasharray:6 8;animation:m 3s linear infinite}
+@keyframes m{to{stroke-dashoffset:-28}}
+button{font:inherit;color:inherit;background:none;border:1px solid #8cc7c2;border-radius:30px;padding:6px 14px;margin:0 6px 8px 0;cursor:pointer}
+button[aria-pressed=true]{background:#8cc7c2;color:#0f1f2b}
+#detail{border-left:2px solid #8cc7c2;padding-left:18px;min-height:150px;margin-top:12px}
+label{display:block;margin:14px 0}
+input{width:100%;accent-color:#8cc7c2}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:20px 0}
+.out b{display:block;font:300 1.8rem Fraunces,serif}
+small{opacity:.7}
+@media(prefers-reduced-motion:reduce){.route{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#study">Education</a><a href="#work">Hamburg</a><a href="#sim">Voyage model</a><a href="#more">Experience</a><a href="#why">Why engineering</a><a href="cv.pdf" download>Download CV</a></nav>
+
+<section>
+<h1>Understanding the world. Learning to engineer it.</h1>
+<p>I’m Your Name, from Athens. I studied international relations in Boston, worked in shipping in Hamburg, and want to study systems engineering.</p>
+<svg viewBox="0 0 600 200" role="img" aria-label="Path from Aetomilitsa to Athens, Boston and Hamburg">
+<path class="route" d="M60 40L170 150L330 60L520 130"/>
+<circle cx="60" cy="40" r="6"/><circle cx="170" cy="150" r="6"/><circle cx="330" cy="60" r="6"/><circle cx="520" cy="130" r="6"/>
+<text x="20" y="25">Aetomilitsa</text><text x="145" y="178">Athens</text><text x="305" y="42">Boston</text><text x="485" y="160">Hamburg</text>
+</svg>
+<p>Aetomilitsa, my grandfather’s village in the Grammos mountains, is part of why my pull toward the mountains is stronger than my pull toward the sea.</p>
+</section>
+
+<section id="study">
+<h2>A multidisciplinary foundation</h2>
+<p>BA in International Relations, concentration in International Business and Economics, minor in Philosophy. GPA about 3.7.</p>
+<p>International relations taught me to look at institutions, economics at trade-offs, and philosophy at how an argument holds together.</p>
+<p><small>Languages: Greek, English, Spanish, German. Tools: Excel.</small></p>
+</section>
+
+<section id="work">
+<h2>H. Vogemann, Hamburg</h2>
+<p>Maritime Project Management Intern, September 2025 to September 2026. Choose a part of the work to explore it.</p>
+<div id="tabs"></div>
+<div id="detail" aria-live="polite"></div>
+</section>
+
+<section id="sim">
+<h2>One decision, several consequences</h2>
+<p>Change a variable and see what else moves. This is a hypothetical voyage of 5,000 nautical miles, not company or vessel data, and not a model I built at work.</p>
+<label>Speed: <span id="vs"></span> knots<input id="s" type="range" min="8" max="16" step="0.5" value="12"></label>
+<label>Fuel used per day at 12 knots: <span id="vf"></span> tonnes<input id="f" type="range" min="20" max="40" value="28"></label>
+<label>Bunker price: $<span id="vb"></span> per tonne<input id="b" type="range" min="400" max="900" step="10" value="600"></label>
+<label>Port expenses: $<span id="vp"></span><input id="p" type="range" min="40000" max="160000" step="5000" value="80000"></label>
+<div class="out" id="out" aria-live="polite"></div>
+<svg viewBox="0 0 400 160" role="img" aria-label="Daily fuel use rising steeply with speed"><path id="curve" class="route"/><circle id="dot" r="7"/><text x="0" y="14">Fuel per day</text><text x="330" y="156">Speed</text></svg>
+<p><small>Assumes daily fuel use rises with the cube of speed, $900,000 freight revenue and $8,000 daily running costs. Weather, currents, contracts and waiting time are left out.</small></p>
+</section>
+
+<section id="more">
+<h2>A broader international perspective</h2>
+<h3>Young Citizens, London</h3><p>Digital Product and Communications Specialist.</p>
+<h3>QST, Tokyo</h3><p>International experience and research.</p>
+<h3>Greek Consulate, Boston</h3><p>Public relations internship.</p>
+<h3>Housing Rights Initiative</h3><p>Research experience.</p>
+</section>
+
+<section id="why">
+<h2>Why systems engineering</h2>
+<p>In Hamburg I saw that one decision can affect many parts of a voyage. I also reached the limits of my technical toolkit.</p>
+<p>I want the mathematical, computational and engineering tools to model, analyse and improve complex operations. BU’s LEAP is the bridge I’m seeking: a route into engineering designed for people from other fields.</p>
+<p>In time, I hope to join my family’s maritime business and build a shipping company of my own.</p>
+<h3>Contact</h3><p><a href="mailto:you@example.com">you@example.com</a></p>
+</section>
+
+<script>
+const W=[
+["Vessel operations","Worked on","I supported day-to-day vessel management on behalf of shipowners."],
+["People network","Worked on","Coordination linking shipowners, captains, port agents and shore teams. A delay or gap in one link reaches the others."],
+["Voyage profitability","Worked with","Excel calculations bringing together revenue, bunker consumption and prices, sailing time, distance and port expenses."],
+["Vessel performance","Worked with","Following fuel consumption and types, speed, distance, voyage data and operational deviations."],
+["Ports and bunkering","Exposed to","Bunkering, port calls, agency quotations, crew changes, sanctions checks and handovers."],
+["HSEQ and welfare","Exposed to","Fair employment, recruitment practices, forced labour, debt bondage, contract substitution and seafarer welfare."]
+];
+const $=id=>document.getElementById(id);
+W.forEach((w,i)=>{const b=document.createElement("button");b.textContent=w[0];b.onclick=()=>show(i);$("tabs").append(b)});
+function show(i){[...$("tabs").children].forEach((b,j)=>b.setAttribute("aria-pressed",i===j));$("detail").innerHTML=`<h3>${W[i][0]}</h3><p><small>${W[i][1]}</small></p><p>${W[i][2]}</p>`}
+const x=v=>20+(v-8)*45, y=t=>140-t*1.2;
+const money=n=>"$"+Math.round(n).toLocaleString("en-US");
+function calc(){
+  const v=+$("s").value,f=+$("f").value,b=+$("b").value,p=+$("p").value;
+  const days=5000/(v*24),daily=f*(v/12)**3,fuel=days*daily*b,result=900000-fuel-p-days*8000;
+  $("vs").textContent=v;$("vf").textContent=f;$("vb").textContent=b;$("vp").textContent=p.toLocaleString("en-US");
+  $("out").innerHTML=[["Days at sea",days.toFixed(1)],["Fuel cost",money(fuel)],["Voyage result",money(result)],["Result per day",money(result/days)]].map(o=>`<div>${o[0]}<b>${o[1]}</b></div>`).join("");
+  let d="";for(let s=8;s<=16;s+=.5)d+=(d?"L":"M")+x(s)+" "+y(f*(s/12)**3);
+  $("curve").setAttribute("d",d);$("dot").setAttribute("cx",x(v));$("dot").setAttribute("cy",y(daily));
+}
+["s","f","b","p"].forEach(id=>$(id).oninput=calc);
+show(0);calc();
+</script>
+</body>
+</html>
