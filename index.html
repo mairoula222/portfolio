@@ -3,114 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name | From operations to systems</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<title>Maria Kachrimanidi | An atlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
+:root{--navy:#10233b;--ivory:#f3eee2;--sea:#4f7f93;--burnt:#c4622d}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font:400 16px/1.7 Manrope,sans-serif;background:#0f1f2b;color:#eeece4}
-nav{position:sticky;top:0;background:#0f1f2bf2;padding:12px 6vw;display:flex;gap:18px;flex-wrap:wrap;z-index:2}
-a{color:inherit}
-section{padding:80px 6vw;max-width:1000px;margin:auto;border-bottom:1px solid #ffffff22}
-h1,h2,h3{font-family:Fraunces,serif;font-weight:300;line-height:1.15}
-h1{font-size:clamp(2.6rem,8vw,5.5rem);margin:16px 0}
-h2{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:20px}
-h3{font-size:1.4rem;margin:28px 0 8px}
-p{max-width:40em;margin-bottom:12px}
-svg{width:100%;height:auto;margin:20px 0;fill:#eeece4;font-size:15px}
-.route{fill:none;stroke:#8cc7c2;stroke-width:2;stroke-dasharray:6 8;animation:m 3s linear infinite}
-@keyframes m{to{stroke-dashoffset:-28}}
-button{font:inherit;color:inherit;background:none;border:1px solid #8cc7c2;border-radius:30px;padding:6px 14px;margin:0 6px 8px 0;cursor:pointer}
-button[aria-pressed=true]{background:#8cc7c2;color:#0f1f2b}
-#detail{border-left:2px solid #8cc7c2;padding-left:18px;min-height:150px;margin-top:12px}
-label{display:block;margin:14px 0}
-input{width:100%;accent-color:#8cc7c2}
-.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:20px 0}
-.out b{display:block;font:300 1.8rem Fraunces,serif}
-small{opacity:.7}
-@media(prefers-reduced-motion:reduce){.route{animation:none}html{scroll-behavior:auto}}
+body{background:var(--ivory);color:var(--navy);font:14px/1.75 "IBM Plex Mono",monospace}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:300;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.5rem)}h2{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:24px}h3{font-size:2rem;margin-bottom:8px}
+header,section{padding:56px 6vw}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:32px}a{color:inherit}
+.dark{background:var(--navy);color:var(--ivory)}
+.scroll{overflow-x:auto}
+#map{display:block;width:100%;max-width:680px;margin:auto}
+#places{background:#0b1a2e;color:#f3eee2}
+#sys{display:block;width:100%;max-width:800px;min-width:520px}
+text{font:13px "IBM Plex Mono",monospace;fill:currentColor}
+button{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid transparent;margin-right:18px;padding:6px 0;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--burnt)}
+:focus-visible{outline:2px solid var(--burnt)}
+#story{max-width:40em;min-height:170px;padding-top:20px}
+#story img{max-width:100%;margin-top:14px}
+.row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;border-top:1px solid #8886;padding:22px 0}
+details{margin:6px 0}summary{cursor:pointer}small{color:var(--burnt)}
+#sys g{transition:transform 1.4s ease;cursor:pointer}
+#sys line{stroke:var(--sea);opacity:0;transition:opacity 1s}
+#sys.net line{opacity:.5}#sys line.on{stroke:var(--burnt);opacity:1;stroke-width:2}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<nav><a href="#study">Education</a><a href="#work">Hamburg</a><a href="#sim">Voyage model</a><a href="#more">Experience</a><a href="#why">Why engineering</a><a href="cv.pdf" download>Download CV</a></nav>
+<header>
+<nav><a href="#places">I. Places</a><a href="#now">II. Present</a><a href="#next">III. Next</a><a href="cv.pdf" download>CV</a></nav>
+<h1>Maria Kachrimanidi</h1>
+<p>An atlas of where I come from, what I have done and where I want to go.</p>
+</header>
 
-<section>
-<h1>Understanding the world. Learning to engineer it.</h1>
-<p>I’m Your Name, from Athens. I studied international relations in Boston, worked in shipping in Hamburg, and want to study systems engineering.</p>
-<svg viewBox="0 0 600 200" role="img" aria-label="Path from Aetomilitsa to Athens, Boston and Hamburg">
-<path class="route" d="M60 40L170 150L330 60L520 130"/>
-<circle cx="60" cy="40" r="6"/><circle cx="170" cy="150" r="6"/><circle cx="330" cy="60" r="6"/><circle cx="520" cy="130" r="6"/>
-<text x="20" y="25">Aetomilitsa</text><text x="145" y="178">Athens</text><text x="305" y="42">Boston</text><text x="485" y="160">Hamburg</text>
-</svg>
-<p>Aetomilitsa, my grandfather’s village in the Grammos mountains, is part of why my pull toward the mountains is stronger than my pull toward the sea.</p>
-</section>
-
-<section id="study">
-<h2>A multidisciplinary foundation</h2>
-<p>BA in International Relations, concentration in International Business and Economics, minor in Philosophy. GPA about 3.7.</p>
-<p>International relations taught me to look at institutions, economics at trade-offs, and philosophy at how an argument holds together.</p>
-<p><small>Languages: Greek, English, Spanish, German. Tools: Excel.</small></p>
-</section>
-
-<section id="work">
-<h2>H. Vogemann, Hamburg</h2>
-<p>Maritime Project Management Intern, September 2025 to September 2026. Choose a part of the work to explore it.</p>
+<section id="places">
+<h2>The places that made me</h2>
+<div class="scroll"><svg id="map" aria-label="Globe of my places"></svg></div>
+<p>Drag to spin the globe. Press near a place to travel there.</p>
 <div id="tabs"></div>
-<div id="detail" aria-live="polite"></div>
+<div id="story" aria-live="polite"></div>
 </section>
 
-<section id="sim">
-<h2>One decision, several consequences</h2>
-<p>Change a variable and see what else moves. This is a hypothetical voyage of 5,000 nautical miles, not company or vessel data, and not a model I built at work.</p>
-<label>Speed: <span id="vs"></span> knots<input id="s" type="range" min="8" max="16" step="0.5" value="12"></label>
-<label>Fuel used per day at 12 knots: <span id="vf"></span> tonnes<input id="f" type="range" min="20" max="40" value="28"></label>
-<label>Bunker price: $<span id="vb"></span> per tonne<input id="b" type="range" min="400" max="900" step="10" value="600"></label>
-<label>Port expenses: $<span id="vp"></span><input id="p" type="range" min="40000" max="160000" step="5000" value="80000"></label>
-<div class="out" id="out" aria-live="polite"></div>
-<svg viewBox="0 0 400 160" role="img" aria-label="Daily fuel use rising steeply with speed"><path id="curve" class="route"/><circle id="dot" r="7"/><text x="0" y="14">Fuel per day</text><text x="330" y="156">Speed</text></svg>
-<p><small>Assumes daily fuel use rises with the cube of speed, $900,000 freight revenue and $8,000 daily running costs. Weather, currents, contracts and waiting time are left out.</small></p>
+<section id="now" class="dark">
+<h2>The present</h2>
+<div class="row"><h3>H. Vogemann, Hamburg</h3><div>
+<p>Maritime Project Management Intern, September 2025 to September 2026.</p>
+<details open><summary>Voyages and people <small>worked on</small></summary><p>Supporting day-to-day vessel management and coordinating with captains, port agents and shore teams.</p></details>
+<details><summary>Profitability and performance <small>worked with</small></summary><p>Excel voyage calculations, fuel consumption, speed, distance and voyage data.</p></details>
+<details><summary>Ports and seafarers <small>exposed to</small></summary><p>Bunkering, port calls, crew changes, sanctions checks, handovers, HSEQ and seafarer welfare.</p></details>
+</div></div>
+<div class="row"><h3>Education</h3><p>BA in International Relations, concentration in International Business and Economics, minor in Philosophy. GPA about 3.7.</p></div>
+<div class="row"><h3>Other experience</h3><p>Young Citizens, London: digital product and communications.<br>Greek Consulate, Boston: public relations internship.<br>QST, Tokyo: international experience and research.<br>Housing Rights Initiative: research.</p></div>
+<div class="row"><h3>Skills and languages</h3><p>Excel. Greek, English, Spanish, German.</p></div>
 </section>
 
-<section id="more">
-<h2>A broader international perspective</h2>
-<h3>Young Citizens, London</h3><p>Digital Product and Communications Specialist.</p>
-<h3>QST, Tokyo</h3><p>International experience and research.</p>
-<h3>Greek Consulate, Boston</h3><p>Public relations internship.</p>
-<h3>Housing Rights Initiative</h3><p>Research experience.</p>
+<section id="next">
+<h2>The next frontier</h2>
+<p style="max-width:40em">Studying institutions, economics and philosophy taught me to look from several angles. Shipping showed me a real system where those angles collide. I want to study Systems Engineering through BU’s LEAP to gain the mathematical, computational and engineering tools to model and improve such systems, beginning with maritime operations.</p>
+<p><br>Watch my places become a system, then choose a part to see what it touches.</p>
+<div class="scroll"><svg id="sys" viewBox="0 0 800 440"></svg></div>
+<button id="flip"></button>
+<h3 style="margin-top:40px">Contact</h3><p><a href="mailto:you@example.com">you@example.com</a></p>
 </section>
 
-<section id="why">
-<h2>Why systems engineering</h2>
-<p>In Hamburg I saw that one decision can affect many parts of a voyage. I also reached the limits of my technical toolkit.</p>
-<p>I want the mathematical, computational and engineering tools to model, analyse and improve complex operations. BU’s LEAP is the bridge I’m seeking: a route into engineering designed for people from other fields.</p>
-<p>In time, I hope to join my family’s maritime business and build a shipping company of my own.</p>
-<h3>Contact</h3><p><a href="mailto:you@example.com">you@example.com</a></p>
-</section>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
-const W=[
-["Vessel operations","Worked on","I supported day-to-day vessel management on behalf of shipowners."],
-["People network","Worked on","Coordination linking shipowners, captains, port agents and shore teams. A delay or gap in one link reaches the others."],
-["Voyage profitability","Worked with","Excel calculations bringing together revenue, bunker consumption and prices, sailing time, distance and port expenses."],
-["Vessel performance","Worked with","Following fuel consumption and types, speed, distance, voyage data and operational deviations."],
-["Ports and bunkering","Exposed to","Bunkering, port calls, agency quotations, crew changes, sanctions checks and handovers."],
-["HSEQ and welfare","Exposed to","Fair employment, recruitment practices, forced labour, debt bondage, contract substitution and seafarer welfare."]
+// name, longitude, latitude, story, label offset x, y, photo file
+const P=[
+["Aetomilitsa",20.86,40.28,"Personal roots: my grandfather’s village in the Grammos mountains. My pull toward the mountains is stronger than my pull toward the sea.",-105,-8,"aetomilitsa.jpg"],
+["Athens",23.73,37.98,"Home, and my connection to Greece.",10,18,"athens.jpg"],
+["Boston",-71.06,42.36,"University education, formative academic years and an internship at the Greek Consulate.",-22,-14,"boston.jpg"],
+["Tokyo",139.69,35.68,"Global business immersion and exposure to international organizations.",-45,-14,"tokyo.jpg"],
+["London",-0.13,51.51,"Professional experience with Young Citizens in digital product and communications.",-62,4,"london.jpg"],
+["Hamburg",9.99,53.55,"Maritime operations, and my introduction to the shipping industry.",8,-10,"hamburg.jpg"]
 ];
-const $=id=>document.getElementById(id);
-W.forEach((w,i)=>{const b=document.createElement("button");b.textContent=w[0];b.onclick=()=>show(i);$("tabs").append(b)});
-function show(i){[...$("tabs").children].forEach((b,j)=>b.setAttribute("aria-pressed",i===j));$("detail").innerHTML=`<h3>${W[i][0]}</h3><p><small>${W[i][1]}</small></p><p>${W[i][2]}</p>`}
-const x=v=>20+(v-8)*45, y=t=>140-t*1.2;
-const money=n=>"$"+Math.round(n).toLocaleString("en-US");
-function calc(){
-  const v=+$("s").value,f=+$("f").value,b=+$("b").value,p=+$("p").value;
-  const days=5000/(v*24),daily=f*(v/12)**3,fuel=days*daily*b,result=900000-fuel-p-days*8000;
-  $("vs").textContent=v;$("vf").textContent=f;$("vb").textContent=b;$("vp").textContent=p.toLocaleString("en-US");
-  $("out").innerHTML=[["Days at sea",days.toFixed(1)],["Fuel cost",money(fuel)],["Voyage result",money(result)],["Result per day",money(result/days)]].map(o=>`<div>${o[0]}<b>${o[1]}</b></div>`).join("");
-  let d="";for(let s=8;s<=16;s+=.5)d+=(d?"L":"M")+x(s)+" "+y(f*(s/12)**3);
-  $("curve").setAttribute("d",d);$("dot").setAttribute("cx",x(v));$("dot").setAttribute("cy",y(daily));
+
+// the globe
+const svg=d3.select("#map").attr("viewBox","0 0 600 600");
+const proj=d3.geoOrthographic().scale(285).translate([300,300]).rotate([-15,-35]),geo=d3.geoPath(proj);
+const ll=P.map(p=>[p[1],p[2]]);
+const flat=d3.geoNaturalEarth1().fitExtent([[60,50],[940,390]],{type:"MultiPoint",coordinates:ll}),XY=ll.map(flat);
+const ball=svg.append("path").attr("fill","#1b4263").attr("stroke","#8fc1d4");
+const grid=svg.append("path").attr("fill","none").attr("stroke","#ffffff22");
+const land=svg.append("path").attr("fill","#d8ccae");
+const route=svg.append("path").attr("fill","none").attr("stroke","#ff8a4c").attr("stroke-width",2.5).attr("stroke-dasharray","7 5");
+const pins=P.map((p,i)=>{
+  const g=svg.append("g");
+  g.append("circle").attr("r",6).attr("fill","#c4622d").attr("stroke","#fff");
+  g.append("text").attr("x",p[4]).attr("y",p[5]).style("fill","#fff").style("paint-order","stroke").attr("stroke","#10233b").attr("stroke-width",4).text(p[0]);
+  d3.select("#tabs").append("button").text(p[0]).on("click",()=>go(i));
+  return g;
+});
+const me=svg.append("text").style("font-size","32px").attr("text-anchor","middle");
+let shape,at=1,pos=ll[1],line=null,spin=true,trip;
+function draw(){
+  ball.attr("d",geo({type:"Sphere"}));grid.attr("d",geo(d3.geoGraticule10()));
+  if(shape)land.attr("d",geo(shape));
+  route.attr("d",line?geo(line):null);
+  const c=proj.invert([300,300]),seen=q=>d3.geoDistance(q,c)<1.55;
+  pins.forEach((g,i)=>g.attr("display",seen(ll[i])?null:"none").attr("transform",`translate(${proj(ll[i])})`));
+  me.attr("display",seen(pos)?null:"none").attr("x",proj(pos)[0]).attr("y",proj(pos)[1]-10);
 }
-["s","f","b","p"].forEach(id=>$(id).oninput=calc);
-show(0);calc();
+d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/land-50m.json").then(w=>{shape=topojson.feature(w,w.objects.land);draw()});
+function show(i){
+  d3.selectAll("#tabs button").attr("aria-pressed",(d,j)=>i===j);
+  const s=document.getElementById("story"),h=document.createElement("h3"),t=document.createElement("p"),img=new Image();
+  h.textContent=P[i][0];t.textContent=P[i][3];img.alt=P[i][0];img.onerror=()=>img.remove();img.src=P[i][6];
+  s.replaceChildren(h,t,img);
+}
+function go(i){
+  spin=false;show(i);if(trip)trip.stop();
+  const start=pos,path=d3.geoInterpolate(start,ll[i]),far=d3.geoDistance(start,ll[i]);
+  const legs=far>.4?["🚌","✈️","🚆"]:i===5?["🚆","🚌","🚢"]:["🚌","🚆"];at=i;
+  const r0=proj.rotate(),turn=d3.interpolate(r0,[r0[0]+((-ll[i][0]-r0[0])%360+540)%360-180,-ll[i][1],0]);
+  trip=d3.timer(t=>{
+    const k=d3.easeCubicInOut(Math.min(1,t/3200));
+    me.text(legs[Math.min(legs.length-1,Math.floor(k*legs.length))]);
+    pos=path(k);line={type:"LineString",coordinates:[start,pos]};
+    proj.rotate(turn(k));draw();if(k===1)trip.stop();
+  });
+}
+svg.style("touch-action","none").style("cursor","grab")
+.call(d3.drag().clickDistance(5)
+  .on("start",()=>{spin=false;if(trip)trip.stop()})
+  .on("drag",e=>{const r=proj.rotate();proj.rotate([r[0]+e.dx*.35,Math.max(-80,Math.min(80,r[1]-e.dy*.35))]);draw()}))
+.on("click",e=>{
+  const m=d3.pointer(e),c=proj.invert([300,300]);
+  const near=d3.least(d3.range(P.length).filter(i=>d3.geoDistance(ll[i],c)<1.55),i=>{const q=proj(ll[i]);return Math.hypot(q[0]-m[0],q[1]-m[1])});
+  if(near!==undefined)go(near);
+});
+me.text("🧍");show(1);draw();
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)d3.timer(()=>{if(spin){const r=proj.rotate();proj.rotate([r[0]+.08,r[1]]);draw()}return !spin});
+
+// places become a system
+const S=["Vessel","Port","Fuel","Cost","Time","People","Information","Decisions"];
+const to=[[400,220],[640,110],[190,110],[200,340],[610,340],[400,60],[710,225],[400,390]];
+const from=to.map((_,i)=>{const [x,y]=XY[i%6];return [x*.8,y*.8+40]});
+const L=[[0,1],[0,2],[0,5],[2,3],[1,3],[1,4],[4,3],[5,6],[6,1],[6,7],[7,0],[7,3],[2,4]];
+const sys=d3.select("#sys");
+const lines=sys.selectAll("line").data(L).join("line").attr("x1",d=>to[d[0]][0]).attr("y1",d=>to[d[0]][1]).attr("x2",d=>to[d[1]][0]).attr("y2",d=>to[d[1]][1]);
+const nodes=sys.selectAll("g").data(S).join("g").attr("tabindex",0).on("click keydown",(e,d)=>{const i=S.indexOf(d);lines.classed("on",l=>l.includes(i))});
+nodes.append("circle").attr("r",9).attr("fill","#c4622d");
+const lab=nodes.append("text").attr("y",-16).attr("text-anchor","middle");
+let net;
+function flip(v){
+  net=v;sys.classed("net",v);lines.classed("on",false);
+  nodes.style("transform",(d,i)=>{const [x,y]=(v?to:from)[i];return `translate(${x}px,${y}px)`});
+  lab.text((d,i)=>v?d:i<6?P[i][0]:"");
+  document.getElementById("flip").textContent=v?"Show the places again":"Turn places into a system";
+}
+flip(false);
+document.getElementById("flip").onclick=()=>flip(!net);
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){setTimeout(()=>flip(true),900);io.disconnect()}},{threshold:.6});
+io.observe(document.getElementById("sys"));
 </script>
 </body>
 </html>
